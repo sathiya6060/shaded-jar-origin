@@ -1,0 +1,197 @@
+{
+    "reportSchema": "1.1",
+    "scanInfo": {
+        "engineVersion": "13.1.0",
+        "dataSource": [
+        ]
+
+            ,"analysisExceptions":[
+{            
+            
+            
+            "exception":{"message":"org.owasp.dependencycheck.analyzer.exception.AnalysisException: Could not connect to Central search. Analysis failed; disabling Central analyzer - this could lead to both false positives and false negatives."
+                ,"stackTrace":[
+"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:332)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(Unknown Source)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)"
+,"java.base\/java.lang.Thread.run(Unknown Source)"
+                ]
+                ,            
+            
+            
+            "cause":{"message":"java.io.IOException: Finally failed connecting to Central search. Giving up after 3 tries."
+                ,"stackTrace":[
+"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:380)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(Unknown Source)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)"
+,"java.base\/java.lang.Thread.run(Unknown Source)"
+                ]
+                ,            
+            
+            
+            "cause":{"message":"org.apache.hc.client5.http.ConnectTimeoutException: Connect to https:\/\/search.maven.org:443 failed: Read timed out"
+                ,"stackTrace":[
+"java.base\/sun.nio.ch.NioSocketImpl.timedRead(Unknown Source)"
+,"java.base\/sun.nio.ch.NioSocketImpl.implRead(Unknown Source)"
+,"java.base\/sun.nio.ch.NioSocketImpl.read(Unknown Source)"
+,"java.base\/sun.nio.ch.NioSocketImpl$1.read(Unknown Source)"
+,"java.base\/java.net.Socket$SocketInputStream.read(Unknown Source)"
+,"java.base\/sun.security.ssl.SSLSocketInputRecord.read(Unknown Source)"
+,"java.base\/sun.security.ssl.SSLSocketInputRecord.readHeader(Unknown Source)"
+,"java.base\/sun.security.ssl.SSLSocketInputRecord.decode(Unknown Source)"
+,"java.base\/sun.security.ssl.SSLTransport.decode(Unknown Source)"
+,"java.base\/sun.security.ssl.SSLSocketImpl.decode(Unknown Source)"
+,"java.base\/sun.security.ssl.SSLSocketImpl.readHandshakeRecord(Unknown Source)"
+,"java.base\/sun.security.ssl.SSLSocketImpl.startHandshake(Unknown Source)"
+,"java.base\/sun.security.ssl.SSLSocketImpl.startHandshake(Unknown Source)"
+,"org.apache.hc.client5.http.ssl.AbstractClientTlsStrategy.executeHandshake(AbstractClientTlsStrategy.java:252)"
+,"org.apache.hc.client5.http.ssl.AbstractClientTlsStrategy.upgrade(AbstractClientTlsStrategy.java:211)"
+,"org.apache.hc.client5.http.ssl.DefaultClientTlsStrategy.upgrade(DefaultClientTlsStrategy.java:48)"
+,"org.apache.hc.client5.http.impl.io.DefaultHttpClientConnectionOperator.upgradeToTls(DefaultHttpClientConnectionOperator.java:263)"
+,"org.apache.hc.client5.http.impl.io.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:227)"
+,"org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:547)"
+,"org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:164)"
+,"org.apache.hc.client5.http.impl.classic.InternalExecRuntime.connectEndpoint(InternalExecRuntime.java:174)"
+,"org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:144)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:192)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:138)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:112)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:186)"
+,"org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:245)"
+,"org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:188)"
+,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:779)"
+,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:749)"
+,"org.owasp.dependencycheck.data.central.CentralSearch.searchSha1(CentralSearch.java:163)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:357)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(Unknown Source)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)"
+,"java.base\/java.lang.Thread.run(Unknown Source)"
+                ]
+            }
+
+            }
+
+            }
+}
+            ]
+
+    },
+    "projectInfo": {
+        "name": "fat-jar",
+        "reportDate": "2026-12-29T07:56:41.385498059Z",
+        "credits": {
+            "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
+            "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+            "NPM": "This report may contain data retrieved from the Github Advisory Database (via NPM Audit API): https://github.com/advisories/",
+            "RETIREJS": "This report may contain data retrieved from the RetireJS community: https://retirejs.github.io/retire.js/",
+            "OSSINDEX": "This report may contain data retrieved from the Sonatype Guide OSS Index API: https://www.sonatype.com/products/sonatype-guide/oss-index-users"
+        }
+    },
+    "dependencies": [
+{
+            "isVirtual": false,
+            "fileName": "fatapp-1.0.jar",
+            "filePath": "\/home\/hatch\/workspace\/shaded-jar-proof\/tools-proof\/fat-dir\/fatapp-1.0.jar"
+,"md5": "8eff7c48d6698dd601d39bed3cc866bf",
+            "sha1": "a919c839ce0ef4f5c7b9ed3a769e6d6f6824b683",
+            "sha256": "c9bfb0ddf33e249cf2791130547d113a53093769d6e2299be80a5323073154d9"            ,"evidenceCollected": {
+                "vendorEvidence": [
+{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "file",
+                            "name": "name",
+                            "value": "fatapp"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "shadow"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "Manifest",
+                            "name": "build-jdk-spec",
+                            "value": "21"
+                        }
+                ],
+                "productEvidence": [
+{
+                            "type": "product",
+                            "confidence": "HIGH",
+                            "source": "file",
+                            "name": "name",
+                            "value": "fatapp"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "MEDIUM",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "21"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "Manifest",
+                            "name": "build-jdk-spec",
+                            "value": "21"
+                    }
+                ],
+                "versionEvidence": [
+                    {
+                        "type": "version",
+                        "confidence": "MEDIUM",
+                        "source": "file",
+                        "name": "name",
+                        "value": "fatapp"
+                    }
+,                    {
+                        "type": "version",
+                        "confidence": "HIGH",
+                        "source": "file",
+                        "name": "version",
+                        "value": "1.0"
+                    }
+,                    {
+                        "type": "version",
+                        "confidence": "MEDIUM",
+                        "source": "jar",
+                        "name": "package name",
+                        "value": "21"
+                    }
+,                    {
+                        "type": "version",
+                        "confidence": "LOW",
+                        "source": "Manifest",
+                        "name": "build-jdk-spec",
+                        "value": "21"
+                    }
+                ]
+            }
+
+        }    ]
+}
