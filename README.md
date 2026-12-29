@@ -2,6 +2,7 @@
 
 # Shaded Jar Origin
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25752353.svg)](https://doi.org/10.5281/zenodo.25752353)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3-stdlib_only-green.svg)](shaded_jar.py)
 [![Tests](https://img.shields.io/badge/tests-19_pass_1_skipped-brightgreen.svg)](REPORT.md)
