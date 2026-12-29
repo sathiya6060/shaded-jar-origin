@@ -8,10 +8,10 @@ jobs:
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: "21"
+          java-version: "21.0.13"
       - uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: "8.14.3"
+          gradle-version: "8.14.9"
       - name: Build Gradle Shadow fat jar
         working-directory: next/gradle-app
         run: gradle shadowJar --no-daemon
