@@ -1,12 +1,34 @@
 # Changelog
 
+## v0.2.3 — 29 Dec 2026
+
+- Documentation cleanup: report rewritten in English, citation and
+  changelog brought up to date, paper and comparison links added.
+- Build tools updated: Gradle 8.14.9, Shadow plugin 8.3.11, Java
+  pinned in CI.
+
+## v0.2.2 — 29 Dec 2026
+
+- Comparison with LibScout and log4shell-hunter on the same fat jar.
+  LibScout found 7 of 7 with a heavy setup; the hunter found Log4j
+  only. Correct claim kept narrow: four free scanners tested found
+  0 of 7.
+
+## v0.2.1 — 29 Dec 2026
+
+- Gradle Shadow CI proof passes, 7 of 7 detected.
+
+## v0.2.0 — 29 Dec 2026
+
+- Obfuscation detection 6 of 7 (was 0 of 7). minimizeJar detection
+  7 of 7 (was 5 of 7). Gradle Shadow CI proof included.
+
 ## 29 Dec 2026
 
 - Step 4 fix: structural scoring detects 6 of 7 ProGuard-obfuscated
   libraries (jackson-annotations still misses), combined verdict
   detects 7 of 7 minimizeJar libraries, Guava false-positive check
-  still clean. Gradle Shadow CI workflow added; proof pending a
-  green run.
+  still clean. Gradle Shadow CI workflow added; green run followed in v0.2.1.
 
 - Synthetic proof: fingerprint detects shaded and renamed classes,
   7/7 tests pass.

@@ -60,9 +60,9 @@ proof: `Shaded-Jar-Proof.pdf`.
 
 That table is the claim, nothing wider: four free scanners I tested found
 none of the seven. Other tools do find shaded libraries. I ran two of
-them on the same fat jar. log4shell-hunter found the shaded Log4j, though
+them on the same fat jar. [log4shell-hunter](https://github.com/pfichtner/log4shell-hunter) found the shaded Log4j, though
 only as a possible 2.1+ match, not the exact 2.14.1, and it checks
-nothing else. LibScout found all seven at their exact versions. Getting
+nothing else. [LibScout](https://github.com/reddr/libscout) found all seven at their exact versions. Getting
 there took a Java 8 rebuild, a profile for every library, and converting
 the jar to an APK first, because LibScout works on Android apps. This
 tool reads the jar as it is, with Python and nothing else installed.
@@ -88,11 +88,16 @@ python3 shaded_jar.py --help
 - `minimizeJar` builds: **7 of 7**. The verdict now combines coverage
   with distinct exact-fingerprint matches, since tree-shaking drops
   classes and coverage alone undersells what is there.
-- Gradle Shadow output: CI workflow builds the shadow jar and scans it
-  (`.github/workflows/gradle-shadow.yml`); local proof still pending.
+- Gradle Shadow output: **7 of 7** in CI. The workflow
+  (`.github/workflows/gradle-shadow.yml`) builds the shadow jar on
+  GitHub Actions and scans all seven libraries; the run passed.
 - One database alone is not version proof. Compare candidate versions and
   take the best coverage; the correct Log4j version ranked first among five.
 - Small proof of concept, seven libraries. Not production ready.
+
+## Paper
+
+Preprint: https://doi.org/10.5281/zenodo.25752425
 
 ## Citation
 

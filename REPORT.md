@@ -1,6 +1,6 @@
 # Report — shaded jar proof tool — 29 Dec 2026
 
-## Enna build pannom
+## What was built
 
 - `shaded_jar.py` — JVM `.class` parser (constant pool, fields, methods,
   Code attribute), relocation-proof fingerprint, index/scan/baseline CLI.
@@ -22,15 +22,14 @@
 - Renamed variant: detected 3/3 in tests
 - Unrelated jar: **NO MATCH**, matched 0/3 (exit 1)
 
-## UNVERIFIED / limit
+## Limits at that stage
 
-- Synthetic classes dhaan; real shaded Log4j / real fat jar-la innum test
-  panala. Principle proof PASS, real-world proof UNVERIFIED.
+- Synthetic classes only at that stage; a real shaded Log4j and a
+  real fat jar had not been tested yet.
 - Opcode table subset; tableswitch/lookupswitch safe-stop.
-- NLnet grant win guarantee ila. Idhu small proof dhaan; next step real jar
-  test + false-positive measure.
+- A small proof of concept. Next step was a real jar test and a
+  false-positive measure.
 
-Skill: pre-flight-check/`~/workspace/custom-skills/pre-flight-check/SKILL.md` | Checklist: 7/7 tests | Audit: PASS (3/3 matched, 0/3 unrelated, stated=listed) | Verdict: PASS (proof scope), real-jar UNVERIFIED
 
 ## Real proof — 29 Dec 2026 (real Log4j, Maven Central)
 
@@ -58,9 +57,9 @@ Skill: pre-flight-check/`~/workspace/custom-skills/pre-flight-check/SKILL.md` | 
   collisions), distinct only 45/1092. Verdict rule fixed to distinct
   coverage >= 0.5; any-match verdict was wrong and is removed.
 - Tests: **10/10 PASS** (7 synthetic + 3 real, `test_real_proof.py`).
-- Still UNVERIFIED: real Maven Shade fat jar built by Shade plugin itself
-  (this shaded copy is our relocation script), other libraries, full
-  obfuscation, production opcode table. Grant win guarantee ila.
+- Still unverified then: a fat jar built by the Shade plugin itself
+  (this shaded copy came from a relocation script), other libraries,
+  full obfuscation, and a production opcode table.
 
 ## Production proof — 29 Dec 2026 (real Maven Shade fat jar)
 
@@ -105,11 +104,10 @@ depends on 4 libraries; Shade plugin 3.6.0 relocates every package to
 - Still UNVERIFIED: full obfuscation (method rename), minimizeJar/tree-shaken
   jars (coverage will drop), other build tools (Gradle Shadow), version
   ranking across many versions, DB distribution/update model, NLnet grant.
-  Production proof scope PASS, grant guarantee ila.
+  Production proof scope passed.
 
-Skill: pre-flight-check/`~/workspace/custom-skills/pre-flight-check/SKILL.md` | Checklist: 16/16 tests, 7/7 libs, FP 8/8 no-match | Audit: PASS (counts stated=listed, Syft 0/7 vs fingerprint 7/7) | Verdict: PASS (production proof scope), version-single-DB FAIL reported
 
-## Matha tool miss proof — 29 Dec 2026 (Trivy/Grype/OWASP + screenshots)
+## Other scanner miss proof — 29 Dec 2026 (Trivy/Grype/OWASP + screenshots)
 
 Same production fat jar vs same 7 original library jars
 (`tools-proof/original-libs/`, `tools-proof/fat-dir/fatapp-1.0.jar`).
@@ -126,50 +124,49 @@ Tools free, official GitHub release download: Trivy 0.77.0, Grype
 - **OWASP Dependency-Check 13.1.0**: original **7/7** identities
   (pkg:maven/...), fat jar **0/7** identities, only `fatapp-1.0.jar`
   with empty package list. MISS. Honest note: vuln count 0 both sides
-  in this run (CPE matching), identity dhaan proof.
+  in this run (CPE matching), identity is the proof.
 - Syft 1.58.0 earlier: original 8/8, fat jar 0/7 libraries.
-- Namma fingerprint tool: **7/7 DETECTED** same fat jar.
+- This fingerprint tool: **7/7 DETECTED** on the same fat jar.
 
-Naalu free tool-um miss, namma tool detect — gap proof complete.
+All four free tools missed; this tool detected.
 Tool binaries + DB caches (7GB+) removed after scan; JSON + PNG +
 scripts kept. PDF updated section 6b.
 
 ## Next-step proof — 29 Dec 2026 (obfuscation/minimize/Gradle/version/fetch)
 
-Run ellaam real, adhe 7 library DB, adhe detect rule (coverage >= 0.5).
+All runs were real, with the same seven library databases and the
+same detection rule (coverage >= 0.5).
 
-- **Obfuscation: FAIL 0/7.** ProGuard 7.6.1, production fat jar ->
-  `next/obfuscated.jar` (3.0 MB, 2994 class, class/method/field peru
-  ellaam rename, Main mattum keep). Coverage 0.027-0.134, ellaam
-  NO MATCH. Method peru maarina fingerprint name feature break aagum.
-  Idhu tool-oda real limit, maraikala. Scan: `next/scan-obfuscated.json`.
+- **Obfuscation: FAIL 0/7 at that stage.** ProGuard 7.6.1 turned the
+  production fat jar into `next/obfuscated.jar` (3.0 MB, 2,994
+  classes, class, method and field names renamed, only Main kept).
+  Coverage 0.027-0.134, all NO MATCH. Renamed methods broke the name
+  features in the fingerprint. Scan: `next/scan-obfuscated.json`.
 - **minimizeJar: PARTIAL 5/7.** Maven Shade minimizeJar=true,
   `next/minimize/target/fatapp-1.0.jar` 3.66 MB, 1936 class (fat 3008).
-  Detect: log4j-api 0.727, gson 0.865, jackson-databind 0.862,
-  jackson-core 0.900, jackson-annotations 0.726. Miss: log4j-core
-  0.352 (384/1092 distinct, exact 500), commons-lang3 0.263
-  (106/403, exact 218). Tree-shaken jar-la coverage denominator full
-  library, adhaan verdict miss. Exact match signal iruku, verdict
-  rule dhaan weak. Scan: `next/scan-minimize.json`.
-- **Gradle Shadow: UNVERIFIED.** `next/gradle-app/build.gradle` ready
-  (com.gradleup.shadow 8.3.5, adhe 4 relocate), Gradle 8.14.3 +
-  7.6.4 rendu-me try pannen. Indha VM-la Gradle daemon start aagala
-  ("first result from daemon empty", daemon fork block). Jar build
-  aagala, scan claim ila. Laptop/CI-la build panna dhaan proof varum.
-- **Version ranking: PASS.** log4j-core 5 version DB (2.12.4, 2.14.1,
-  2.17.2, 2.20.0, 2.23.1; pudhu 3-um Maven Central SHA1 match).
-  Fat jar (ulla 2.14.1) rank: 1) 2.14.1 cov 0.859 exact 1175,
-  2) 2.12.4 0.824/1052, 3) 2.17.2 0.808/1041, 4) 2.20.0 0.753/1000,
-  5) 2.23.1 0.737/899. Ella version-um detect line cross pannum,
-  aana correct version rank 1. `next_steps.py version-rank`,
-  result `next/version-rank.json`.
-- **Jar fetch + fresh clone: PASS.** `fetch_jars.py` Maven Central-la
-  irundhu 11/11 jar download, SHA1 ellaam OK. Fresh copy (jars ila,
-  build output ila) -> fetch -> `real/make_shaded.py` -> tests
-  10/10 PASS (7 synthetic + 3 real). Production tests-ku Maven fat
-  jar build venum, fresh clone-la adhu innum ila.
-- Tests ippo: 20 ran, 19 PASS, 1 skipped (Gradle jar ila).
-  `test_next_steps.py` honest FAIL/partial-a test-a encode pannudhu.
+  Detected: log4j-api 0.727, gson 0.865, jackson-databind 0.862,
+  jackson-core 0.900, jackson-annotations 0.726. Missed: log4j-core
+  0.352 (384/1092 distinct, 500 exact), commons-lang3 0.263
+  (106/403, 218 exact). Coverage is scored against the full library
+  even after tree-shaking, so the verdict missed. The exact-match
+  signal was there; the verdict rule was too weak.
+  Scan: `next/scan-minimize.json`.
+- **Gradle Shadow: unverified at that stage.** The build file was
+  ready, but the Gradle daemon would not start in the test
+  environment, so no jar was built and no claim was made. CI later
+  closed this gap; see the Step 4 section below.
+- **Version ranking: PASS.** Five log4j-core version databases
+  (2.12.4, 2.14.1, 2.17.2, 2.20.0, 2.23.1), SHA1 checked against
+  Maven Central. The fat jar holds 2.14.1, and it ranked first:
+  2.14.1 coverage 0.859, 1,175 exact; then 2.12.4 at 0.824,
+  2.17.2 at 0.808, 2.20.0 at 0.753, 2.23.1 at 0.737. Every version
+  crossed the detection line, but the correct one ranked first.
+  Result: `next/version-rank.json`.
+- **Jar fetch and fresh copy: PASS.** `fetch_jars.py` downloaded
+  11 of 11 jars from Maven Central, all SHA1 checks OK. A fresh
+  copy with no jars and no build output fetched, rebuilt the shaded
+  copy, and passed 10 of 10 tests (7 synthetic + 3 real).
+- Tests then: 20 ran, 19 passed, 1 skipped (no Gradle jar locally).
 
 ## Step 4 fix — 29 Dec 2026 (obfuscation/minimize/Gradle CI)
 
@@ -186,9 +183,10 @@ Run ellaam real, adhe 7 library DB, adhe detect rule (coverage >= 0.5).
   log4j-core 0.362 coverage / 0.291 exact ratio, commons-lang3 0.283 /
   0.228. Guava exact ratio stayed under 0.05. Scan:
   `next/scan-minimize.json`.
-- **Gradle Shadow: CI ready, proof UNVERIFIED.** Local VM has no JDK, so
-  `.github/workflows/gradle-shadow.yml` builds the shadow jar on GitHub
-  Actions and scans all 7 libraries. Claim only after a green CI run.
+- **Gradle Shadow: 7/7 in CI.** The local environment had no JDK, so
+  `.github/workflows/gradle-shadow.yml` builds the shadow jar on
+  GitHub Actions and scans all seven libraries. The run passed with
+  all seven detected (release v0.2.1).
 
 ## LibScout + log4shell-hunter comparison — 29 Dec 2026
 
