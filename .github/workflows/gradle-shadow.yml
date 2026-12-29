@@ -1,0 +1,39 @@
+name: gradle-shadow
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  shadow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Build Gradle Shadow fat jar
+        working-directory: next/gradle-app
+        run: gradle shadowJar --no-daemon
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Scan the shadow jar against all seven libraries
+        run: |
+          python3 - <<'PY'
+          import json, sys
+          import shaded_jar as sj
+          jar = "next/gradle-app/build/libs/gradle-fatapp-1.0.jar"
+          libs = ["log4j-core-2.14.1", "log4j-api-2.14.1",
+                  "commons-lang3-3.14.0", "gson-2.11.0",
+                  "jackson-databind-2.18.2", "jackson-core-2.18.2",
+                  "jackson-annotations-2.18.2"]
+          classes, identity = sj.read_jar(jar)
+          parsed = (classes, identity, list(sj.read_jar.skipped))
+          failed = []
+          for name in libs:
+              with open(f"production/db/{name}.json") as fh:
+                  r = sj.scan_jar(jar, json.load(fh), parsed=parsed)
+              print(name, r["verdict"], r["coverage"])
+              if r["verdict"] != "ORIGIN DETECTED":
+                  failed.append(name)
+          sys.exit(1 if failed else 0)
+          PY
