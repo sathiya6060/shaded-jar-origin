@@ -189,3 +189,30 @@ Run ellaam real, adhe 7 library DB, adhe detect rule (coverage >= 0.5).
 - **Gradle Shadow: CI ready, proof UNVERIFIED.** Local VM has no JDK, so
   `.github/workflows/gradle-shadow.yml` builds the shadow jar on GitHub
   Actions and scans all 7 libraries. Claim only after a green CI run.
+
+## LibScout + log4shell-hunter comparison — 29 Dec 2026
+
+Same fat jar, same seven libraries. I wanted to check the claim before
+saying it out loud, so I ran the two open tools that say they handle
+renaming.
+
+- **log4shell-hunter: Log4j only.** It found the shaded Log4j as a
+  possible 2.1+ match. No exact version, and the other six libraries
+  are outside what it looks for.
+- **LibScout: 7/7 exact versions.** log4j-core/api 2.14.1,
+  commons-lang3 3.14.0, gson 2.11.0, jackson-databind/core/annotations
+  2.18.2, all full matches, no partials. Setup was the hard part:
+  Java 8 rebuild, JDK 8 rt.jar standing in for the Android SDK jar,
+  one profile per library, then D8 dex plus a manifest to turn the
+  fat jar into an APK, since match mode only takes APKs.
+- **This tool: 7/7 exact versions**, Python standard library, jar
+  scanned directly. Obfuscation 6/7, minimizeJar 7/7.
+
+Correct claim: the four free scanners I tested (Syft, Trivy, Grype,
+OWASP Dependency-Check) found 0 of 7 in the shaded fat jar. Not "no
+way exists" — LibScout and the hunter both find shaded code, and paid
+tools such as Sonatype and JFrog fingerprint bytecode too. The gap is
+in the free scanners people actually run, and the difference here is
+setup: a direct jar scan against a profile-and-convert pipeline.
+
+Screenshot: `docs/comparison.png`.

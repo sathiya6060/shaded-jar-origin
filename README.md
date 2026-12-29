@@ -58,6 +58,17 @@ jackson-core 2.18.2, jackson-annotations 2.18.2. An unrelated Guava jar
 gave no match in either direction. Full record: `REPORT.md`, screenshot
 proof: `Shaded-Jar-Proof.pdf`.
 
+That table is the claim, nothing wider: four free scanners I tested found
+none of the seven. Other tools do find shaded libraries. I ran two of
+them on the same fat jar. log4shell-hunter found the shaded Log4j, though
+only as a possible 2.1+ match, not the exact 2.14.1, and it checks
+nothing else. LibScout found all seven at their exact versions. Getting
+there took a Java 8 rebuild, a profile for every library, and converting
+the jar to an APK first, because LibScout works on Android apps. This
+tool reads the jar as it is, with Python and nothing else installed.
+
+![Comparison](docs/comparison.png)
+
 ## Quick start
 
 Python 3 standard library only. No network, no JDK needed.
