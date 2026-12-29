@@ -1,0 +1,57 @@
+{
+  "identity": {
+    "groupId": "org.example",
+    "artifactId": "vulnlog",
+    "version": "1.2.3"
+  },
+  "classes": [
+    {
+      "original_name": "org/example/vulnlog/Logger",
+      "fingerprint": "cab9fa94db9f13b4",
+      "features": [
+        "f:layoutL*;",
+        "f:levelI",
+        "m:<init>()V",
+        "m:log(L*;)V",
+        "m:setLevel(I)V",
+        "op:1c7fb7f5f16b",
+        "op:629e66fee997",
+        "op:c7b6f8f087eb",
+        "r:<init>",
+        "r:formatMessage",
+        "r:level",
+        "s:pattern-layout",
+        "s:vulnlog: "
+      ]
+    },
+    {
+      "original_name": "org/example/vulnlog/Lookup",
+      "fingerprint": "c614174479499f0c",
+      "features": [
+        "f:PREFIXL*;",
+        "m:lookup(L*;)L*;",
+        "m:resolve(L*;)L*;",
+        "op:b1d5e4dc6df3",
+        "op:b97a7949fd6c",
+        "r:resolve",
+        "s:jndi:",
+        "s:ldap://",
+        "s:lookup-failed"
+      ]
+    },
+    {
+      "original_name": "org/example/vulnlog/PatternLayout",
+      "fingerprint": "904ea4e2d869a2d3",
+      "features": [
+        "f:patternL*;",
+        "m:formatMessage(L*;)L*;",
+        "m:getPattern()L*;",
+        "op:9a9bb776a7b0",
+        "op:b1d5e4dc6df3",
+        "r:lookup",
+        "r:pattern",
+        "s:%d %p %m%n"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "shaded-jar-origin"
+abstract: "Proof-of-concept tool that identifies Java libraries shaded into fat jars by bytecode fingerprint, even after package relocation and metadata removal. On a Maven Shade fat jar it detected 7/7 relocated libraries while Syft, Trivy, Grype and OWASP Dependency-Check detected 0/7. Known limits: ProGuard obfuscation FAIL 0/7, minimizeJar PARTIAL 5/7, Gradle Shadow UNVERIFIED."
+type: software
+authors:
+  - family-names: "S"
+    given-names: "Sathiyaseelan"
+    orcid: "https://orcid.org/0009-0008-5211-8437"
+repository-code: "https://github.com/sathiya6060/shaded-jar-origin"
+license: Apache-2.0
+version: 0.1.0
+date-released: 2026-12-29

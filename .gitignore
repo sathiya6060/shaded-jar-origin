@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+# third-party jars: fetch from Maven Central, keep .sha1 only
+real/*.jar
+production/libs/*.jar
+production/large-merged.jar
+# build output
+production/app/target/
+# tool caches
+tools-proof/*-db/
+*.db
+.tools/
+next/minimize/target/
+next/gradle-app/build/
+next/gradle-app/.gradle/
+next/obfuscated.jar
+next/versions/*.jar

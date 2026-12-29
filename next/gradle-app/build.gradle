@@ -1,0 +1,27 @@
+plugins {
+    id 'java'
+    id 'application'
+    id 'com.gradleup.shadow' version '8.3.5'
+}
+repositories { mavenCentral() }
+dependencies {
+    implementation 'org.apache.logging.log4j:log4j-core:2.14.1'
+    implementation 'org.apache.commons:commons-lang3:3.14.0'
+    implementation 'com.google.code.gson:gson:2.11.0'
+    implementation 'com.fasterxml.jackson.core:jackson-databind:2.18.2'
+}
+application { mainClass = 'demo.Main' }
+shadowJar {
+    archiveBaseName = 'gradle-fatapp'
+    archiveClassifier = ''
+    archiveVersion = '1.0'
+    relocate 'org.apache.logging.log4j', 'shadow.log4j'
+    relocate 'org.apache.commons.lang3', 'shadow.lang3'
+    relocate 'com.google.gson', 'shadow.gson'
+    relocate 'com.fasterxml.jackson', 'shadow.jackson'
+    exclude 'META-INF/maven/**'
+    exclude 'META-INF/*.SF'
+    exclude 'META-INF/*.DSA'
+    exclude 'META-INF/*.RSA'
+    exclude 'module-info.class'
+}
