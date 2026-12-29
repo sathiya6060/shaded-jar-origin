@@ -70,11 +70,15 @@ python3 shaded_jar.py --help
 
 ## Limits, plainly
 
-- Obfuscated jars (ProGuard renaming methods and fields): **0 of 7**.
-  Method-name changes break the current fingerprint.
-- `minimizeJar` builds: **5 of 7**. The signal is there, the verdict rule
-  needs work.
-- Gradle Shadow output: not verified yet.
+- Obfuscated jars (ProGuard renaming methods and fields): **6 of 7**.
+  A structural score (opcode sequences, strings, descriptor shapes)
+  carries renamed classes. jackson-annotations still misses at 0.466
+  coverage; it is mostly annotation types with little code.
+- `minimizeJar` builds: **7 of 7**. The verdict now combines coverage
+  with distinct exact-fingerprint matches, since tree-shaking drops
+  classes and coverage alone undersells what is there.
+- Gradle Shadow output: CI workflow builds the shadow jar and scans it
+  (`.github/workflows/gradle-shadow.yml`); local proof still pending.
 - One database alone is not version proof. Compare candidate versions and
   take the best coverage; the correct Log4j version ranked first among five.
 - Small proof of concept, seven libraries. Not production ready.

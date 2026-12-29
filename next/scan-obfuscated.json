@@ -1,51 +1,65 @@
 {
   "log4j-core-2.14.1": {
-    "verdict": "NO MATCH",
-    "coverage": 0.093,
-    "distinct_matched": 102,
+    "verdict": "ORIGIN DETECTED",
+    "coverage": 0.78,
+    "distinct_matched": 852,
     "distinct_known": 1092,
-    "exact_fingerprint_matches": 227
+    "exact_fingerprint_matches": 226,
+    "exact_distinct": 9,
+    "exact_distinct_ratio": 0.008
   },
   "log4j-api-2.14.1": {
-    "verdict": "NO MATCH",
-    "coverage": 0.119,
-    "distinct_matched": 21,
+    "verdict": "ORIGIN DETECTED",
+    "coverage": 0.767,
+    "distinct_matched": 135,
     "distinct_known": 176,
-    "exact_fingerprint_matches": 225
+    "exact_fingerprint_matches": 225,
+    "exact_distinct": 7,
+    "exact_distinct_ratio": 0.04
   },
   "commons-lang3-3.14.0": {
-    "verdict": "NO MATCH",
-    "coverage": 0.134,
-    "distinct_matched": 54,
+    "verdict": "ORIGIN DETECTED",
+    "coverage": 0.799,
+    "distinct_matched": 322,
     "distinct_known": 403,
-    "exact_fingerprint_matches": 212
+    "exact_fingerprint_matches": 212,
+    "exact_distinct": 11,
+    "exact_distinct_ratio": 0.027
   },
   "gson-2.11.0": {
-    "verdict": "NO MATCH",
-    "coverage": 0.13,
-    "distinct_matched": 29,
+    "verdict": "ORIGIN DETECTED",
+    "coverage": 0.794,
+    "distinct_matched": 177,
     "distinct_known": 223,
-    "exact_fingerprint_matches": 202
+    "exact_fingerprint_matches": 202,
+    "exact_distinct": 3,
+    "exact_distinct_ratio": 0.013
   },
   "jackson-databind-2.18.2": {
-    "verdict": "NO MATCH",
-    "coverage": 0.051,
-    "distinct_matched": 40,
+    "verdict": "ORIGIN DETECTED",
+    "coverage": 0.847,
+    "distinct_matched": 668,
     "distinct_known": 789,
-    "exact_fingerprint_matches": 220
+    "exact_fingerprint_matches": 220,
+    "exact_distinct": 3,
+    "exact_distinct_ratio": 0.004
   },
   "jackson-core-2.18.2": {
-    "verdict": "NO MATCH",
-    "coverage": 0.043,
-    "distinct_matched": 9,
+    "verdict": "ORIGIN DETECTED",
+    "coverage": 0.891,
+    "distinct_matched": 188,
     "distinct_known": 211,
-    "exact_fingerprint_matches": 200
+    "exact_fingerprint_matches": 200,
+    "exact_distinct": 1,
+    "exact_distinct_ratio": 0.005
   },
   "jackson-annotations-2.18.2": {
     "verdict": "NO MATCH",
-    "coverage": 0.027,
-    "distinct_matched": 2,
+    "coverage": 0.466,
+    "distinct_matched": 34,
     "distinct_known": 73,
-    "exact_fingerprint_matches": 219
+    "exact_fingerprint_matches": 219,
+    "exact_distinct": 2,
+    "exact_distinct_ratio": 0.027
   }
 }

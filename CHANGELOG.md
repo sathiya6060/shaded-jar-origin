@@ -2,6 +2,12 @@
 
 ## 29 Dec 2026
 
+- Step 4 fix: structural scoring detects 6 of 7 ProGuard-obfuscated
+  libraries (jackson-annotations still misses), combined verdict
+  detects 7 of 7 minimizeJar libraries, Guava false-positive check
+  still clean. Gradle Shadow CI workflow added; proof pending a
+  green run.
+
 - Synthetic proof: fingerprint detects shaded and renamed classes,
   7/7 tests pass.
 - Real proof: log4j-core 2.14.1 from Maven Central, package renamed,

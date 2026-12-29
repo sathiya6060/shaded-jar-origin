@@ -1,7 +1,5 @@
-"""Next-step proof tests (29 Dec 2026): obfuscation, minimizeJar,
-Gradle Shadow, version ranking. Honest limits encoded as tests:
-obfuscation FAILS detection today, minimizeJar partial. Skips if
-artifacts missing (build steps in REPORT.md)."""
+"""Next-step proof tests: obfuscation, minimizeJar, Gradle Shadow,
+version ranking. Skips if artifacts missing (build steps in REPORT.md)."""
 import json
 import os
 import unittest
@@ -33,23 +31,21 @@ FAT = os.path.join(ROOT, "production/app/target/fatapp-1.0.jar")
 
 @unittest.skipUnless(os.path.exists(OBF), "obfuscated jar not built")
 class TestObfuscation(unittest.TestCase):
-    def test_full_obfuscation_defeats_detection_today(self):
-        # ProGuard renames methods/fields too; fingerprint names break.
+    def test_obfuscated_libraries_still_detected(self):
+        # ProGuard renames methods/fields; structural features must carry.
         results = scan_all(OBF)
         detected = [n for n, r in results.items()
                     if r["verdict"] == "ORIGIN DETECTED"]
-        self.assertEqual(detected, [])
+        self.assertGreaterEqual(len(detected), 5, detected)
 
 
 @unittest.skipUnless(os.path.exists(MIN), "minimize jar not built")
 class TestMinimizeJar(unittest.TestCase):
-    def test_minimize_partial_detection(self):
+    def test_minimize_all_detected(self):
         results = scan_all(MIN)
         detected = {n for n, r in results.items()
                     if r["verdict"] == "ORIGIN DETECTED"}
-        self.assertEqual(len(detected), 5)
-        self.assertNotIn("log4j-core-2.14.1", detected)
-        self.assertNotIn("commons-lang3-3.14.0", detected)
+        self.assertEqual(len(detected), 7, detected)
 
 
 @unittest.skipUnless(os.path.exists(GRADLE), "gradle fat jar not built")

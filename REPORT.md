@@ -170,3 +170,22 @@ Run ellaam real, adhe 7 library DB, adhe detect rule (coverage >= 0.5).
   jar build venum, fresh clone-la adhu innum ila.
 - Tests ippo: 20 ran, 19 PASS, 1 skipped (Gradle jar ila).
   `test_next_steps.py` honest FAIL/partial-a test-a encode pannudhu.
+
+## Step 4 fix — 29 Dec 2026 (obfuscation/minimize/Gradle CI)
+
+- **Obfuscation: 6/7 PASS.** Structural score added: opcode digests,
+  string constants, descriptor shapes, member names dropped. Coverage:
+  log4j-core 0.780, log4j-api 0.767, commons-lang3 0.799, gson 0.794,
+  jackson-databind 0.847, jackson-core 0.891. Miss: jackson-annotations
+  0.466 (34/73), mostly annotation types, little code to fingerprint.
+  Guava false-positive check: NO MATCH against all 7, coverage
+  0.035-0.094. Scan: `next/scan-obfuscated.json`.
+- **minimizeJar: 7/7 PASS.** Verdict combines coverage with distinct
+  exact fingerprints: detected when coverage >= 0.5, or coverage >= 0.25
+  with exact-distinct ratio >= 0.2 and at least 50 distinct matches.
+  log4j-core 0.362 coverage / 0.291 exact ratio, commons-lang3 0.283 /
+  0.228. Guava exact ratio stayed under 0.05. Scan:
+  `next/scan-minimize.json`.
+- **Gradle Shadow: CI ready, proof UNVERIFIED.** Local VM has no JDK, so
+  `.github/workflows/gradle-shadow.yml` builds the shadow jar on GitHub
+  Actions and scans all 7 libraries. Claim only after a green CI run.

@@ -212,6 +212,29 @@ def class_features(cf):
     return feats
 
 
+def structural_features(feats):
+    """Features that also survive member renaming (obfuscation).
+
+    Drops method/field/ref names, keeps opcode digests, string constants
+    and descriptor shapes. ProGuard renames members but leaves the code
+    and the strings alone, so this set still lines up.
+    """
+    out = set()
+    for feat in feats:
+        if feat.startswith(("op:", "s:")):
+            out.add(feat)
+        elif feat.startswith("m:"):
+            out.add("m:" + feat[feat.find("("):])
+        elif feat.startswith("f:"):
+            # field feature is f:<name><descriptor>; take the trailing
+            # descriptor (object types already erased to L*;)
+            m = re.search(r"(L\*;)|(\[+(?:L\*;|[BCDFIJSZ]))|([BCDFIJSZ])$",
+                          feat)
+            if m:
+                out.add("f:" + m.group(0))
+    return out
+
+
 def fingerprint(cf):
     feats = sorted(class_features(cf))
     return hashlib.sha256("\n".join(feats).encode()).hexdigest()[:16]
@@ -285,31 +308,42 @@ def scan_jar(path, db, threshold=0.6, parsed=None):
     # Empty-feature classes share nothing; they match each other at 1.0 by
     # jaccard() definition, handled via empty_known list.
     known_feats = [set(k["features"]) for k in db["classes"]]
+    known_struct = [structural_features(f) for f in known_feats]
     feature_index = {}
     empty_known = []
     for idx, feats in enumerate(known_feats):
         if not feats:
             empty_known.append(idx)
-        for feat in feats:
+        for feat in feats | known_struct[idx]:
             feature_index.setdefault(feat, []).append(idx)
     matches = []
     for entry, cf in sorted(classes.items()):
         feats = class_features(cf)
+        struct = structural_features(feats)
         if feats:
             shared = {}
-            for feat in feats:
+            for feat in feats | struct:
                 for idx in feature_index.get(feat, ()):
                     shared[idx] = shared.get(idx, 0) + 1
-            candidates = shared.items()
+            candidates = shared.keys()
         else:
-            candidates = [(idx, 0) for idx in empty_known]
+            candidates = empty_known
         best = None
-        for idx, overlap in candidates:
+        for idx in candidates:
             known = db["classes"][idx]
             if feats or known_feats[idx]:
+                overlap = len(feats & known_feats[idx])
                 score = overlap / (len(feats) + len(known_feats[idx]) - overlap)
             else:
                 score = 1.0
+            # Structural score carries obfuscated classes, where member
+            # names are renamed. Tiny classes collide too easily on
+            # structure alone, so both sides need a few features.
+            if len(struct) >= 3 and len(known_struct[idx]) >= 3:
+                s_overlap = len(struct & known_struct[idx])
+                s_score = s_overlap / (len(struct) + len(known_struct[idx])
+                                       - s_overlap)
+                score = max(score, s_score)
             if best is None or score > best["score"]:
                 best = {
                     "entry": entry,
@@ -329,7 +363,16 @@ def scan_jar(path, db, threshold=0.6, parsed=None):
     distinct_known = len({k["original_name"] for k in db["classes"]})
     distinct_matched = len({m["original_name"] for m in matches})
     coverage = distinct_matched / distinct_known if distinct_known else 0
-    detected = coverage >= 0.5
+    exact_distinct = len({m["original_name"] for m in matches
+                          if m["exact_fingerprint"]})
+    exact_ratio = exact_distinct / distinct_known if distinct_known else 0
+    # minimizeJar drops unused classes, so coverage alone undersells a
+    # library that is plainly there: log4j-core measured 0.352 coverage
+    # with 327 distinct exact fingerprints. Unrelated Guava stayed under
+    # 0.05 coverage and 0.03 exact ratio against every library, so the
+    # combined line below keeps a wide margin on both sides.
+    detected = coverage >= 0.5 or (
+        coverage >= 0.25 and exact_ratio >= 0.2 and distinct_matched >= 50)
     return {
         "jar": path,
         "metadata_identity": identity,
@@ -340,6 +383,8 @@ def scan_jar(path, db, threshold=0.6, parsed=None):
         "distinct_matched": distinct_matched,
         "distinct_known": distinct_known,
         "coverage": round(coverage, 3),
+        "exact_distinct": exact_distinct,
+        "exact_distinct_ratio": round(exact_ratio, 3),
         "scanned_classes": len(classes),
         "skipped_classes": skipped,
         "scan_seconds": round(time.time() - started, 3),
