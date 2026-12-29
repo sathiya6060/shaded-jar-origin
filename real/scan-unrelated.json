@@ -1,0 +1,668 @@
+{
+  "jar": "real/commons-lang3-3.14.0.jar",
+  "metadata_identity": {
+    "groupId": "org.apache.commons",
+    "artifactId": "commons-lang3",
+    "version": "3.14.0"
+  },
+  "identity": null,
+  "matched_classes": 93,
+  "known_classes": 1093,
+  "distinct_matched": 45,
+  "distinct_known": 1092,
+  "coverage": 0.041,
+  "matches": [
+    {
+      "entry": "META-INF/versions/9/module-info.class",
+      "found_name": "module-info",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/CharRange$1.class",
+      "found_name": "org/apache/commons/lang3/CharRange$1",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/SerializationException.class",
+      "found_name": "org/apache/commons/lang3/SerializationException",
+      "original_name": "org/apache/logging/log4j/core/config/ConfigurationException",
+      "score": 0.75,
+      "exact_fingerprint": false
+    },
+    {
+      "entry": "org/apache/commons/lang3/ThreadUtils$1.class",
+      "found_name": "org/apache/commons/lang3/ThreadUtils$1",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/arch/package-info.class",
+      "found_name": "org/apache/commons/lang3/arch/package-info",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/builder/AbstractSupplier.class",
+      "found_name": "org/apache/commons/lang3/builder/AbstractSupplier",
+      "original_name": "org/apache/logging/log4j/core/config/ScriptsPlugin",
+      "score": 0.667,
+      "exact_fingerprint": false
+    },
+    {
+      "entry": "org/apache/commons/lang3/builder/Builder.class",
+      "found_name": "org/apache/commons/lang3/builder/Builder",
+      "original_name": "org/apache/logging/log4j/core/util/Builder",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/builder/DiffExclude.class",
+      "found_name": "org/apache/commons/lang3/builder/DiffExclude",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/builder/EqualsExclude.class",
+      "found_name": "org/apache/commons/lang3/builder/EqualsExclude",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/builder/HashCodeExclude.class",
+      "found_name": "org/apache/commons/lang3/builder/HashCodeExclude",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/builder/ToStringExclude.class",
+      "found_name": "org/apache/commons/lang3/builder/ToStringExclude",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/builder/ToStringSummary.class",
+      "found_name": "org/apache/commons/lang3/builder/ToStringSummary",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/builder/package-info.class",
+      "found_name": "org/apache/commons/lang3/builder/package-info",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/compare/ComparableUtils$1.class",
+      "found_name": "org/apache/commons/lang3/compare/ComparableUtils$1",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/compare/package-info.class",
+      "found_name": "org/apache/commons/lang3/compare/package-info",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/concurrent/AbstractCircuitBreaker$1.class",
+      "found_name": "org/apache/commons/lang3/concurrent/AbstractCircuitBreaker$1",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/concurrent/AtomicInitializer$1.class",
+      "found_name": "org/apache/commons/lang3/concurrent/AtomicInitializer$1",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/concurrent/AtomicSafeInitializer$1.class",
+      "found_name": "org/apache/commons/lang3/concurrent/AtomicSafeInitializer$1",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/concurrent/BackgroundInitializer$1.class",
+      "found_name": "org/apache/commons/lang3/concurrent/BackgroundInitializer$1",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/concurrent/BasicThreadFactory$1.class",
+      "found_name": "org/apache/commons/lang3/concurrent/BasicThreadFactory$1",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/concurrent/CircuitBreakingException.class",
+      "found_name": "org/apache/commons/lang3/concurrent/CircuitBreakingException",
+      "original_name": "org/apache/logging/log4j/core/config/ConfigurationException",
+      "score": 0.75,
+      "exact_fingerprint": false
+    },
+    {
+      "entry": "org/apache/commons/lang3/concurrent/ConcurrentInitializer.class",
+      "found_name": "org/apache/commons/lang3/concurrent/ConcurrentInitializer",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/concurrent/EventCountCircuitBreaker$1.class",
+      "found_name": "org/apache/commons/lang3/concurrent/EventCountCircuitBreaker$1",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/concurrent/LazyInitializer$1.class",
+      "found_name": "org/apache/commons/lang3/concurrent/LazyInitializer$1",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/concurrent/MultiBackgroundInitializer$1.class",
+      "found_name": "org/apache/commons/lang3/concurrent/MultiBackgroundInitializer$1",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/concurrent/UncheckedExecutionException.class",
+      "found_name": "org/apache/commons/lang3/concurrent/UncheckedExecutionException",
+      "original_name": "org/apache/logging/log4j/core/net/ssl/SslConfigurationException",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/concurrent/UncheckedTimeoutException.class",
+      "found_name": "org/apache/commons/lang3/concurrent/UncheckedTimeoutException",
+      "original_name": "org/apache/logging/log4j/core/net/ssl/SslConfigurationException",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/concurrent/locks/package-info.class",
+      "found_name": "org/apache/commons/lang3/concurrent/locks/package-info",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/concurrent/package-info.class",
+      "found_name": "org/apache/commons/lang3/concurrent/package-info",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/event/package-info.class",
+      "found_name": "org/apache/commons/lang3/event/package-info",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/exception/CloneFailedException.class",
+      "found_name": "org/apache/commons/lang3/exception/CloneFailedException",
+      "original_name": "org/apache/logging/log4j/core/config/ConfigurationException",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/exception/UncheckedException.class",
+      "found_name": "org/apache/commons/lang3/exception/UncheckedException",
+      "original_name": "org/apache/logging/log4j/core/net/ssl/SslConfigurationException",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/exception/UncheckedIllegalAccessException.class",
+      "found_name": "org/apache/commons/lang3/exception/UncheckedIllegalAccessException",
+      "original_name": "org/apache/logging/log4j/core/net/ssl/SslConfigurationException",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/exception/UncheckedInterruptedException.class",
+      "found_name": "org/apache/commons/lang3/exception/UncheckedInterruptedException",
+      "original_name": "org/apache/logging/log4j/core/net/ssl/SslConfigurationException",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/exception/UncheckedReflectiveOperationException.class",
+      "found_name": "org/apache/commons/lang3/exception/UncheckedReflectiveOperationException",
+      "original_name": "org/apache/logging/log4j/core/net/ssl/SslConfigurationException",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/exception/package-info.class",
+      "found_name": "org/apache/commons/lang3/exception/package-info",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/function/Functions.class",
+      "found_name": "org/apache/commons/lang3/function/Functions",
+      "original_name": "org/apache/logging/log4j/core/config/ScriptsPlugin",
+      "score": 0.667,
+      "exact_fingerprint": false
+    },
+    {
+      "entry": "org/apache/commons/lang3/function/package-info.class",
+      "found_name": "org/apache/commons/lang3/function/package-info",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/math/package-info.class",
+      "found_name": "org/apache/commons/lang3/math/package-info",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/mutable/package-info.class",
+      "found_name": "org/apache/commons/lang3/mutable/package-info",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/package-info.class",
+      "found_name": "org/apache/commons/lang3/package-info",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/reflect/TypeUtils$1.class",
+      "found_name": "org/apache/commons/lang3/reflect/TypeUtils$1",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/reflect/package-info.class",
+      "found_name": "org/apache/commons/lang3/reflect/package-info",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/stream/LangCollectors$1.class",
+      "found_name": "org/apache/commons/lang3/stream/LangCollectors$1",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/stream/package-info.class",
+      "found_name": "org/apache/commons/lang3/stream/package-info",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/text/StrLookup$1.class",
+      "found_name": "org/apache/commons/lang3/text/StrLookup$1",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/text/StrMatcher$CharMatcher.class",
+      "found_name": "org/apache/commons/lang3/text/StrMatcher$CharMatcher",
+      "original_name": "org/apache/logging/log4j/core/lookup/StrMatcher$CharMatcher",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/text/StrMatcher$CharSetMatcher.class",
+      "found_name": "org/apache/commons/lang3/text/StrMatcher$CharSetMatcher",
+      "original_name": "org/apache/logging/log4j/core/lookup/StrMatcher$CharSetMatcher",
+      "score": 0.818,
+      "exact_fingerprint": false
+    },
+    {
+      "entry": "org/apache/commons/lang3/text/StrMatcher$NoMatcher.class",
+      "found_name": "org/apache/commons/lang3/text/StrMatcher$NoMatcher",
+      "original_name": "org/apache/logging/log4j/core/lookup/StrMatcher$NoMatcher",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/text/StrMatcher$StringMatcher.class",
+      "found_name": "org/apache/commons/lang3/text/StrMatcher$StringMatcher",
+      "original_name": "org/apache/logging/log4j/core/lookup/StrMatcher$StringMatcher",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/text/StrMatcher$TrimMatcher.class",
+      "found_name": "org/apache/commons/lang3/text/StrMatcher$TrimMatcher",
+      "original_name": "org/apache/logging/log4j/core/lookup/StrMatcher$TrimMatcher",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/text/StrMatcher.class",
+      "found_name": "org/apache/commons/lang3/text/StrMatcher",
+      "original_name": "org/apache/logging/log4j/core/lookup/StrMatcher",
+      "score": 0.962,
+      "exact_fingerprint": false
+    },
+    {
+      "entry": "org/apache/commons/lang3/text/package-info.class",
+      "found_name": "org/apache/commons/lang3/text/package-info",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/text/translate/UnicodeUnpairedSurrogateRemover.class",
+      "found_name": "org/apache/commons/lang3/text/translate/UnicodeUnpairedSurrogateRemover",
+      "original_name": "org/apache/logging/log4j/core/appender/db/jdbc/AbstractConnectionSource",
+      "score": 0.6,
+      "exact_fingerprint": false
+    },
+    {
+      "entry": "org/apache/commons/lang3/text/translate/package-info.class",
+      "found_name": "org/apache/commons/lang3/text/translate/package-info",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/time/AbstractFormatCache.class",
+      "found_name": "org/apache/commons/lang3/time/AbstractFormatCache",
+      "original_name": "org/apache/logging/log4j/core/util/datetime/FormatCache",
+      "score": 0.625,
+      "exact_fingerprint": false
+    },
+    {
+      "entry": "org/apache/commons/lang3/time/DateParser.class",
+      "found_name": "org/apache/commons/lang3/time/DateParser",
+      "original_name": "org/apache/logging/log4j/core/util/datetime/DateParser",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/time/DatePrinter.class",
+      "found_name": "org/apache/commons/lang3/time/DatePrinter",
+      "original_name": "org/apache/logging/log4j/core/util/datetime/DatePrinter",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/time/FastDateFormat$1.class",
+      "found_name": "org/apache/commons/lang3/time/FastDateFormat$1",
+      "original_name": "org/apache/logging/log4j/core/util/datetime/FastDateFormat$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/time/FastDateFormat.class",
+      "found_name": "org/apache/commons/lang3/time/FastDateFormat",
+      "original_name": "org/apache/logging/log4j/core/util/datetime/FastDateFormat",
+      "score": 0.978,
+      "exact_fingerprint": false
+    },
+    {
+      "entry": "org/apache/commons/lang3/time/FastDateParser$1.class",
+      "found_name": "org/apache/commons/lang3/time/FastDateParser$1",
+      "original_name": "org/apache/logging/log4j/core/util/datetime/FastDateParser$1",
+      "score": 0.714,
+      "exact_fingerprint": false
+    },
+    {
+      "entry": "org/apache/commons/lang3/time/FastDateParser$2.class",
+      "found_name": "org/apache/commons/lang3/time/FastDateParser$2",
+      "original_name": "org/apache/logging/log4j/core/util/datetime/FastDateParser$2",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/time/FastDateParser$3.class",
+      "found_name": "org/apache/commons/lang3/time/FastDateParser$3",
+      "original_name": "org/apache/logging/log4j/core/util/datetime/FastDateParser$3",
+      "score": 0.667,
+      "exact_fingerprint": false
+    },
+    {
+      "entry": "org/apache/commons/lang3/time/FastDateParser$4.class",
+      "found_name": "org/apache/commons/lang3/time/FastDateParser$4",
+      "original_name": "org/apache/logging/log4j/core/util/datetime/FastDateParser$4",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/time/FastDateParser$5.class",
+      "found_name": "org/apache/commons/lang3/time/FastDateParser$5",
+      "original_name": "org/apache/logging/log4j/core/util/datetime/FastDateParser$4",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/time/FastDateParser$CopyQuotedStrategy.class",
+      "found_name": "org/apache/commons/lang3/time/FastDateParser$CopyQuotedStrategy",
+      "original_name": "org/apache/logging/log4j/core/util/datetime/FastDateParser$CopyQuotedStrategy",
+      "score": 0.7,
+      "exact_fingerprint": false
+    },
+    {
+      "entry": "org/apache/commons/lang3/time/FastDateParser$ISO8601TimeZoneStrategy.class",
+      "found_name": "org/apache/commons/lang3/time/FastDateParser$ISO8601TimeZoneStrategy",
+      "original_name": "org/apache/logging/log4j/core/util/datetime/FastDateParser$ISO8601TimeZoneStrategy",
+      "score": 0.636,
+      "exact_fingerprint": false
+    },
+    {
+      "entry": "org/apache/commons/lang3/time/FastDateParser$NumberStrategy.class",
+      "found_name": "org/apache/commons/lang3/time/FastDateParser$NumberStrategy",
+      "original_name": "org/apache/logging/log4j/core/util/datetime/FastDateParser$NumberStrategy",
+      "score": 0.786,
+      "exact_fingerprint": false
+    },
+    {
+      "entry": "org/apache/commons/lang3/time/FastDateParser$PatternStrategy.class",
+      "found_name": "org/apache/commons/lang3/time/FastDateParser$PatternStrategy",
+      "original_name": "org/apache/logging/log4j/core/util/datetime/FastDateParser$PatternStrategy",
+      "score": 0.794,
+      "exact_fingerprint": false
+    },
+    {
+      "entry": "org/apache/commons/lang3/time/FastDateParser$Strategy.class",
+      "found_name": "org/apache/commons/lang3/time/FastDateParser$Strategy",
+      "original_name": "org/apache/logging/log4j/core/util/datetime/FastDateParser$Strategy",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/time/FastDateParser$StrategyParser.class",
+      "found_name": "org/apache/commons/lang3/time/FastDateParser$StrategyParser",
+      "original_name": "org/apache/logging/log4j/core/util/datetime/FastDateParser$StrategyParser",
+      "score": 0.677,
+      "exact_fingerprint": false
+    },
+    {
+      "entry": "org/apache/commons/lang3/time/FastDateParser.class",
+      "found_name": "org/apache/commons/lang3/time/FastDateParser",
+      "original_name": "org/apache/logging/log4j/core/util/datetime/FastDateParser",
+      "score": 0.685,
+      "exact_fingerprint": false
+    },
+    {
+      "entry": "org/apache/commons/lang3/time/FastDatePrinter$CharacterLiteral.class",
+      "found_name": "org/apache/commons/lang3/time/FastDatePrinter$CharacterLiteral",
+      "original_name": "org/apache/logging/log4j/core/util/datetime/FastDatePrinter$CharacterLiteral",
+      "score": 0.667,
+      "exact_fingerprint": false
+    },
+    {
+      "entry": "org/apache/commons/lang3/time/FastDatePrinter$DayInWeekField.class",
+      "found_name": "org/apache/commons/lang3/time/FastDatePrinter$DayInWeekField",
+      "original_name": "org/apache/logging/log4j/core/util/datetime/FastDatePrinter$DayInWeekField",
+      "score": 0.647,
+      "exact_fingerprint": false
+    },
+    {
+      "entry": "org/apache/commons/lang3/time/FastDatePrinter$Iso8601_Rule.class",
+      "found_name": "org/apache/commons/lang3/time/FastDatePrinter$Iso8601_Rule",
+      "original_name": "org/apache/logging/log4j/core/util/datetime/FastDatePrinter$Iso8601_Rule",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/time/FastDatePrinter$NumberRule.class",
+      "found_name": "org/apache/commons/lang3/time/FastDatePrinter$NumberRule",
+      "original_name": "org/apache/logging/log4j/core/util/datetime/FastDatePrinter$NumberRule",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/time/FastDatePrinter$PaddedNumberField.class",
+      "found_name": "org/apache/commons/lang3/time/FastDatePrinter$PaddedNumberField",
+      "original_name": "org/apache/logging/log4j/core/util/datetime/FastDatePrinter$PaddedNumberField",
+      "score": 0.6,
+      "exact_fingerprint": false
+    },
+    {
+      "entry": "org/apache/commons/lang3/time/FastDatePrinter$Rule.class",
+      "found_name": "org/apache/commons/lang3/time/FastDatePrinter$Rule",
+      "original_name": "org/apache/logging/log4j/core/util/datetime/FastDatePrinter$Rule",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/time/FastDatePrinter$StringLiteral.class",
+      "found_name": "org/apache/commons/lang3/time/FastDatePrinter$StringLiteral",
+      "original_name": "org/apache/logging/log4j/core/util/datetime/FastDatePrinter$StringLiteral",
+      "score": 0.692,
+      "exact_fingerprint": false
+    },
+    {
+      "entry": "org/apache/commons/lang3/time/FastDatePrinter$TimeZoneNumberRule.class",
+      "found_name": "org/apache/commons/lang3/time/FastDatePrinter$TimeZoneNumberRule",
+      "original_name": "org/apache/logging/log4j/core/util/datetime/FastDatePrinter$TimeZoneNumberRule",
+      "score": 0.8,
+      "exact_fingerprint": false
+    },
+    {
+      "entry": "org/apache/commons/lang3/time/FastDatePrinter$TwelveHourField.class",
+      "found_name": "org/apache/commons/lang3/time/FastDatePrinter$TwelveHourField",
+      "original_name": "org/apache/logging/log4j/core/util/datetime/FastDatePrinter$TwelveHourField",
+      "score": 0.765,
+      "exact_fingerprint": false
+    },
+    {
+      "entry": "org/apache/commons/lang3/time/FastDatePrinter$TwentyFourHourField.class",
+      "found_name": "org/apache/commons/lang3/time/FastDatePrinter$TwentyFourHourField",
+      "original_name": "org/apache/logging/log4j/core/util/datetime/FastDatePrinter$TwentyFourHourField",
+      "score": 0.765,
+      "exact_fingerprint": false
+    },
+    {
+      "entry": "org/apache/commons/lang3/time/FastDatePrinter$TwoDigitMonthField.class",
+      "found_name": "org/apache/commons/lang3/time/FastDatePrinter$TwoDigitMonthField",
+      "original_name": "org/apache/logging/log4j/core/util/datetime/FastDatePrinter$TwoDigitMonthField",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/time/FastDatePrinter$TwoDigitNumberField.class",
+      "found_name": "org/apache/commons/lang3/time/FastDatePrinter$TwoDigitNumberField",
+      "original_name": "org/apache/logging/log4j/core/util/datetime/FastDatePrinter$TwoDigitNumberField",
+      "score": 0.765,
+      "exact_fingerprint": false
+    },
+    {
+      "entry": "org/apache/commons/lang3/time/FastDatePrinter$TwoDigitYearField.class",
+      "found_name": "org/apache/commons/lang3/time/FastDatePrinter$TwoDigitYearField",
+      "original_name": "org/apache/logging/log4j/core/util/datetime/FastDatePrinter$TwoDigitYearField",
+      "score": 0.882,
+      "exact_fingerprint": false
+    },
+    {
+      "entry": "org/apache/commons/lang3/time/FastDatePrinter$UnpaddedMonthField.class",
+      "found_name": "org/apache/commons/lang3/time/FastDatePrinter$UnpaddedMonthField",
+      "original_name": "org/apache/logging/log4j/core/util/datetime/FastDatePrinter$UnpaddedMonthField",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/time/FastDatePrinter$UnpaddedNumberField.class",
+      "found_name": "org/apache/commons/lang3/time/FastDatePrinter$UnpaddedNumberField",
+      "original_name": "org/apache/logging/log4j/core/util/datetime/FastDatePrinter$UnpaddedNumberField",
+      "score": 0.778,
+      "exact_fingerprint": false
+    },
+    {
+      "entry": "org/apache/commons/lang3/time/FastDatePrinter$WeekYear.class",
+      "found_name": "org/apache/commons/lang3/time/FastDatePrinter$WeekYear",
+      "original_name": "org/apache/logging/log4j/core/util/datetime/FastDatePrinter$WeekYear",
+      "score": 0.75,
+      "exact_fingerprint": false
+    },
+    {
+      "entry": "org/apache/commons/lang3/time/FastDatePrinter.class",
+      "found_name": "org/apache/commons/lang3/time/FastDatePrinter",
+      "original_name": "org/apache/logging/log4j/core/util/datetime/FastDatePrinter",
+      "score": 0.64,
+      "exact_fingerprint": false
+    },
+    {
+      "entry": "org/apache/commons/lang3/time/StopWatch$1.class",
+      "found_name": "org/apache/commons/lang3/time/StopWatch$1",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/time/package-info.class",
+      "found_name": "org/apache/commons/lang3/time/package-info",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/tuple/package-info.class",
+      "found_name": "org/apache/commons/lang3/tuple/package-info",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    },
+    {
+      "entry": "org/apache/commons/lang3/util/package-info.class",
+      "found_name": "org/apache/commons/lang3/util/package-info",
+      "original_name": "org/apache/logging/log4j/core/appender/AsyncAppender$1",
+      "score": 1.0,
+      "exact_fingerprint": true
+    }
+  ],
+  "verdict": "NO MATCH"
+}
