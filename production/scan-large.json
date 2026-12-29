@@ -1,0 +1,218 @@
+[
+  {
+    "jar": "production/large-merged.jar",
+    "metadata_identity": {
+      "groupId": "com.google.guava",
+      "artifactId": "guava",
+      "version": "33.4.0-jre"
+    },
+    "identity": {
+      "groupId": "org.apache.commons",
+      "artifactId": "commons-lang3",
+      "version": "3.14.0"
+    },
+    "matched_classes": 850,
+    "known_classes": 403,
+    "distinct_matched": 346,
+    "distinct_known": 403,
+    "coverage": 0.859,
+    "scanned_classes": 5026,
+    "skipped_classes": [],
+    "scan_seconds": 2.713,
+    "verdict": "ORIGIN DETECTED",
+    "db_identity": {
+      "groupId": "org.apache.commons",
+      "artifactId": "commons-lang3",
+      "version": "3.14.0"
+    }
+  },
+  {
+    "jar": "production/large-merged.jar",
+    "metadata_identity": {
+      "groupId": "com.google.guava",
+      "artifactId": "guava",
+      "version": "33.4.0-jre"
+    },
+    "identity": {
+      "groupId": "com.google.code.gson",
+      "artifactId": "gson",
+      "version": "2.11.0"
+    },
+    "matched_classes": 619,
+    "known_classes": 223,
+    "distinct_matched": 197,
+    "distinct_known": 223,
+    "coverage": 0.883,
+    "scanned_classes": 5026,
+    "skipped_classes": [],
+    "scan_seconds": 2.279,
+    "verdict": "ORIGIN DETECTED",
+    "db_identity": {
+      "groupId": "com.google.code.gson",
+      "artifactId": "gson",
+      "version": "2.11.0"
+    }
+  },
+  {
+    "jar": "production/large-merged.jar",
+    "metadata_identity": {
+      "groupId": "com.google.guava",
+      "artifactId": "guava",
+      "version": "33.4.0-jre"
+    },
+    "identity": {
+      "groupId": "com.google.guava",
+      "artifactId": "guava",
+      "version": "33.4.0-jre"
+    },
+    "matched_classes": 2354,
+    "known_classes": 2018,
+    "distinct_matched": 1790,
+    "distinct_known": 2018,
+    "coverage": 0.887,
+    "scanned_classes": 5026,
+    "skipped_classes": [],
+    "scan_seconds": 5.226,
+    "verdict": "ORIGIN DETECTED",
+    "db_identity": {
+      "groupId": "com.google.guava",
+      "artifactId": "guava",
+      "version": "33.4.0-jre"
+    }
+  },
+  {
+    "jar": "production/large-merged.jar",
+    "metadata_identity": {
+      "groupId": "com.google.guava",
+      "artifactId": "guava",
+      "version": "33.4.0-jre"
+    },
+    "identity": {
+      "groupId": "com.fasterxml.jackson.core",
+      "artifactId": "jackson-annotations",
+      "version": "2.18.2"
+    },
+    "matched_classes": 487,
+    "known_classes": 73,
+    "distinct_matched": 53,
+    "distinct_known": 73,
+    "coverage": 0.726,
+    "scanned_classes": 5026,
+    "skipped_classes": [],
+    "scan_seconds": 1.617,
+    "verdict": "ORIGIN DETECTED",
+    "db_identity": {
+      "groupId": "com.fasterxml.jackson.core",
+      "artifactId": "jackson-annotations",
+      "version": "2.18.2"
+    }
+  },
+  {
+    "jar": "production/large-merged.jar",
+    "metadata_identity": {
+      "groupId": "com.google.guava",
+      "artifactId": "guava",
+      "version": "33.4.0-jre"
+    },
+    "identity": {
+      "groupId": "com.fasterxml.jackson.core",
+      "artifactId": "jackson-core",
+      "version": "2.18.2"
+    },
+    "matched_classes": 617,
+    "known_classes": 220,
+    "distinct_matched": 199,
+    "distinct_known": 211,
+    "coverage": 0.943,
+    "scanned_classes": 5026,
+    "skipped_classes": [],
+    "scan_seconds": 2.363,
+    "verdict": "ORIGIN DETECTED",
+    "db_identity": {
+      "groupId": "com.fasterxml.jackson.core",
+      "artifactId": "jackson-core",
+      "version": "2.18.2"
+    }
+  },
+  {
+    "jar": "production/large-merged.jar",
+    "metadata_identity": {
+      "groupId": "com.google.guava",
+      "artifactId": "guava",
+      "version": "33.4.0-jre"
+    },
+    "identity": {
+      "groupId": "com.fasterxml.jackson.core",
+      "artifactId": "jackson-databind",
+      "version": "2.18.2"
+    },
+    "matched_classes": 1211,
+    "known_classes": 789,
+    "distinct_matched": 726,
+    "distinct_known": 789,
+    "coverage": 0.92,
+    "scanned_classes": 5026,
+    "skipped_classes": [],
+    "scan_seconds": 3.518,
+    "verdict": "ORIGIN DETECTED",
+    "db_identity": {
+      "groupId": "com.fasterxml.jackson.core",
+      "artifactId": "jackson-databind",
+      "version": "2.18.2"
+    }
+  },
+  {
+    "jar": "production/large-merged.jar",
+    "metadata_identity": {
+      "groupId": "com.google.guava",
+      "artifactId": "guava",
+      "version": "33.4.0-jre"
+    },
+    "identity": {
+      "groupId": "org.apache.logging.log4j",
+      "artifactId": "log4j-api",
+      "version": "2.14.1"
+    },
+    "matched_classes": 612,
+    "known_classes": 179,
+    "distinct_matched": 162,
+    "distinct_known": 176,
+    "coverage": 0.92,
+    "scanned_classes": 5026,
+    "skipped_classes": [],
+    "scan_seconds": 1.923,
+    "verdict": "ORIGIN DETECTED",
+    "db_identity": {
+      "groupId": "org.apache.logging.log4j",
+      "artifactId": "log4j-api",
+      "version": "2.14.1"
+    }
+  },
+  {
+    "jar": "production/large-merged.jar",
+    "metadata_identity": {
+      "groupId": "com.google.guava",
+      "artifactId": "guava",
+      "version": "33.4.0-jre"
+    },
+    "identity": {
+      "groupId": "org.apache.logging.log4j",
+      "artifactId": "log4j-core",
+      "version": "2.14.1"
+    },
+    "matched_classes": 1513,
+    "known_classes": 1093,
+    "distinct_matched": 939,
+    "distinct_known": 1092,
+    "coverage": 0.86,
+    "scanned_classes": 5026,
+    "skipped_classes": [],
+    "scan_seconds": 3.706,
+    "verdict": "ORIGIN DETECTED",
+    "db_identity": {
+      "groupId": "org.apache.logging.log4j",
+      "artifactId": "log4j-core",
+      "version": "2.14.1"
+    }
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "jar": "production/app/target/fatapp-1.0.jar",
+    "metadata_identity": null,
+    "identity": {
+      "groupId": "org.apache.commons",
+      "artifactId": "commons-lang3",
+      "version": "3.14.0"
+    },
+    "matched_classes": 651,
+    "known_classes": 403,
+    "distinct_matched": 346,
+    "distinct_known": 403,
+    "coverage": 0.859,
+    "scanned_classes": 3008,
+    "skipped_classes": [],
+    "scan_seconds": 1.558,
+    "verdict": "ORIGIN DETECTED",
+    "db_identity": {
+      "groupId": "org.apache.commons",
+      "artifactId": "commons-lang3",
+      "version": "3.14.0"
+    }
+  },
+  {
+    "jar": "production/app/target/fatapp-1.0.jar",
+    "metadata_identity": null,
+    "identity": {
+      "groupId": "com.google.code.gson",
+      "artifactId": "gson",
+      "version": "2.11.0"
+    },
+    "matched_classes": 465,
+    "known_classes": 223,
+    "distinct_matched": 197,
+    "distinct_known": 223,
+    "coverage": 0.883,
+    "scanned_classes": 3008,
+    "skipped_classes": [],
+    "scan_seconds": 1.347,
+    "verdict": "ORIGIN DETECTED",
+    "db_identity": {
+      "groupId": "com.google.code.gson",
+      "artifactId": "gson",
+      "version": "2.11.0"
+    }
+  },
+  {
+    "jar": "production/app/target/fatapp-1.0.jar",
+    "metadata_identity": null,
+    "identity": null,
+    "matched_classes": 336,
+    "known_classes": 2018,
+    "distinct_matched": 30,
+    "distinct_known": 2018,
+    "coverage": 0.015,
+    "scanned_classes": 3008,
+    "skipped_classes": [],
+    "scan_seconds": 3.354,
+    "verdict": "NO MATCH",
+    "db_identity": {
+      "groupId": "com.google.guava",
+      "artifactId": "guava",
+      "version": "33.4.0-jre"
+    }
+  },
+  {
+    "jar": "production/app/target/fatapp-1.0.jar",
+    "metadata_identity": null,
+    "identity": {
+      "groupId": "com.fasterxml.jackson.core",
+      "artifactId": "jackson-annotations",
+      "version": "2.18.2"
+    },
+    "matched_classes": 340,
+    "known_classes": 73,
+    "distinct_matched": 53,
+    "distinct_known": 73,
+    "coverage": 0.726,
+    "scanned_classes": 3008,
+    "skipped_classes": [],
+    "scan_seconds": 0.891,
+    "verdict": "ORIGIN DETECTED",
+    "db_identity": {
+      "groupId": "com.fasterxml.jackson.core",
+      "artifactId": "jackson-annotations",
+      "version": "2.18.2"
+    }
+  },
+  {
+    "jar": "production/app/target/fatapp-1.0.jar",
+    "metadata_identity": null,
+    "identity": {
+      "groupId": "com.fasterxml.jackson.core",
+      "artifactId": "jackson-core",
+      "version": "2.18.2"
+    },
+    "matched_classes": 470,
+    "known_classes": 220,
+    "distinct_matched": 199,
+    "distinct_known": 211,
+    "coverage": 0.943,
+    "scanned_classes": 3008,
+    "skipped_classes": [],
+    "scan_seconds": 1.361,
+    "verdict": "ORIGIN DETECTED",
+    "db_identity": {
+      "groupId": "com.fasterxml.jackson.core",
+      "artifactId": "jackson-core",
+      "version": "2.18.2"
+    }
+  },
+  {
+    "jar": "production/app/target/fatapp-1.0.jar",
+    "metadata_identity": null,
+    "identity": {
+      "groupId": "com.fasterxml.jackson.core",
+      "artifactId": "jackson-databind",
+      "version": "2.18.2"
+    },
+    "matched_classes": 1043,
+    "known_classes": 789,
+    "distinct_matched": 726,
+    "distinct_known": 789,
+    "coverage": 0.92,
+    "scanned_classes": 3008,
+    "skipped_classes": [],
+    "scan_seconds": 1.884,
+    "verdict": "ORIGIN DETECTED",
+    "db_identity": {
+      "groupId": "com.fasterxml.jackson.core",
+      "artifactId": "jackson-databind",
+      "version": "2.18.2"
+    }
+  },
+  {
+    "jar": "production/app/target/fatapp-1.0.jar",
+    "metadata_identity": null,
+    "identity": {
+      "groupId": "org.apache.logging.log4j",
+      "artifactId": "log4j-api",
+      "version": "2.14.1"
+    },
+    "matched_classes": 457,
+    "known_classes": 179,
+    "distinct_matched": 162,
+    "distinct_known": 176,
+    "coverage": 0.92,
+    "scanned_classes": 3008,
+    "skipped_classes": [],
+    "scan_seconds": 1.222,
+    "verdict": "ORIGIN DETECTED",
+    "db_identity": {
+      "groupId": "org.apache.logging.log4j",
+      "artifactId": "log4j-api",
+      "version": "2.14.1"
+    }
+  },
+  {
+    "jar": "production/app/target/fatapp-1.0.jar",
+    "metadata_identity": null,
+    "identity": {
+      "groupId": "org.apache.logging.log4j",
+      "artifactId": "log4j-core",
+      "version": "2.14.1"
+    },
+    "matched_classes": 1337,
+    "known_classes": 1093,
+    "distinct_matched": 938,
+    "distinct_known": 1092,
+    "coverage": 0.859,
+    "scanned_classes": 3008,
+    "skipped_classes": [],
+    "scan_seconds": 2.04,
+    "verdict": "ORIGIN DETECTED",
+    "db_identity": {
+      "groupId": "org.apache.logging.log4j",
+      "artifactId": "log4j-core",
+      "version": "2.14.1"
+    }
+  }
+]
