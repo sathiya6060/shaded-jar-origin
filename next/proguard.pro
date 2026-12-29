@@ -1,0 +1,13 @@
+-injars ../production/app/target/fatapp-1.0.jar
+-outjars obfuscated.jar
+-libraryjars ../.tools/jdk-21.0.13.1+2/jmods/java.base.jmod(!**.jar;!module-info.class)
+-libraryjars ../.tools/jdk-21.0.13.1+2/jmods/java.management.jmod(!**.jar;!module-info.class)
+-libraryjars ../.tools/jdk-21.0.13.1+2/jmods/java.naming.jmod(!**.jar;!module-info.class)
+-libraryjars ../.tools/jdk-21.0.13.1+2/jmods/java.sql.jmod(!**.jar;!module-info.class)
+-libraryjars ../.tools/jdk-21.0.13.1+2/jmods/java.xml.jmod(!**.jar;!module-info.class)
+-libraryjars ../.tools/jdk-21.0.13.1+2/jmods/java.desktop.jmod(!**.jar;!module-info.class)
+-dontshrink
+-dontoptimize
+-dontwarn
+-keep public class demo.Main { public static void main(java.lang.String[]); }
+-keepattributes Signature,Exceptions,InnerClasses,EnclosingMethod

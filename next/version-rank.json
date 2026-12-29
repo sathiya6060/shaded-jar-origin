@@ -1,0 +1,67 @@
+[
+  {
+    "identity": {
+      "groupId": "org.apache.logging.log4j",
+      "artifactId": "log4j-core",
+      "version": "2.14.1"
+    },
+    "verdict": "ORIGIN DETECTED",
+    "coverage": 0.859,
+    "exact_fingerprint_matches": 1175,
+    "distinct_matched": 938,
+    "distinct_known": 1092,
+    "rank": 1
+  },
+  {
+    "identity": {
+      "groupId": "org.apache.logging.log4j",
+      "artifactId": "log4j-core",
+      "version": "2.12.4"
+    },
+    "verdict": "ORIGIN DETECTED",
+    "coverage": 0.824,
+    "exact_fingerprint_matches": 1052,
+    "distinct_matched": 907,
+    "distinct_known": 1101,
+    "rank": 2
+  },
+  {
+    "identity": {
+      "groupId": "org.apache.logging.log4j",
+      "artifactId": "log4j-core",
+      "version": "2.17.2"
+    },
+    "verdict": "ORIGIN DETECTED",
+    "coverage": 0.808,
+    "exact_fingerprint_matches": 1041,
+    "distinct_matched": 919,
+    "distinct_known": 1137,
+    "rank": 3
+  },
+  {
+    "identity": {
+      "groupId": "org.apache.logging.log4j",
+      "artifactId": "log4j-core",
+      "version": "2.20.0"
+    },
+    "verdict": "ORIGIN DETECTED",
+    "coverage": 0.753,
+    "exact_fingerprint_matches": 1000,
+    "distinct_matched": 911,
+    "distinct_known": 1210,
+    "rank": 4
+  },
+  {
+    "identity": {
+      "groupId": "org.apache.logging.log4j",
+      "artifactId": "log4j-core",
+      "version": "2.23.1"
+    },
+    "verdict": "ORIGIN DETECTED",
+    "coverage": 0.737,
+    "exact_fingerprint_matches": 899,
+    "distinct_matched": 888,
+    "distinct_known": 1205,
+    "rank": 5
+  }
+]

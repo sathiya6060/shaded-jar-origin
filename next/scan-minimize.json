@@ -1,0 +1,51 @@
+{
+  "log4j-core-2.14.1": {
+    "verdict": "NO MATCH",
+    "coverage": 0.352,
+    "distinct_matched": 384,
+    "distinct_known": 1092,
+    "exact_fingerprint_matches": 500
+  },
+  "log4j-api-2.14.1": {
+    "verdict": "ORIGIN DETECTED",
+    "coverage": 0.727,
+    "distinct_matched": 128,
+    "distinct_known": 176,
+    "exact_fingerprint_matches": 252
+  },
+  "commons-lang3-3.14.0": {
+    "verdict": "NO MATCH",
+    "coverage": 0.263,
+    "distinct_matched": 106,
+    "distinct_known": 403,
+    "exact_fingerprint_matches": 218
+  },
+  "gson-2.11.0": {
+    "verdict": "ORIGIN DETECTED",
+    "coverage": 0.865,
+    "distinct_matched": 193,
+    "distinct_known": 223,
+    "exact_fingerprint_matches": 310
+  },
+  "jackson-databind-2.18.2": {
+    "verdict": "ORIGIN DETECTED",
+    "coverage": 0.862,
+    "distinct_matched": 680,
+    "distinct_known": 789,
+    "exact_fingerprint_matches": 761
+  },
+  "jackson-core-2.18.2": {
+    "verdict": "ORIGIN DETECTED",
+    "coverage": 0.9,
+    "distinct_matched": 190,
+    "distinct_known": 211,
+    "exact_fingerprint_matches": 297
+  },
+  "jackson-annotations-2.18.2": {
+    "verdict": "ORIGIN DETECTED",
+    "coverage": 0.726,
+    "distinct_matched": 53,
+    "distinct_known": 73,
+    "exact_fingerprint_matches": 201
+  }
+}
