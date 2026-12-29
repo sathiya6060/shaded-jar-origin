@@ -1,0 +1,120 @@
+{
+ "Trivy 0.77.0": {
+  "original": [
+   [
+    "jackson-annotations",
+    "2.18.2"
+   ],
+   [
+    "jackson-core",
+    "2.18.2"
+   ],
+   [
+    "jackson-databind",
+    "2.18.2"
+   ],
+   [
+    "gson",
+    "2.11.0"
+   ],
+   [
+    "commons-lang3",
+    "3.14.0"
+   ],
+   [
+    "log4j-api",
+    "2.14.1"
+   ],
+   [
+    "log4j-core",
+    "2.14.1"
+   ]
+  ],
+  "fat": []
+ },
+ "Grype 0.124.0": {
+  "original": [
+   [
+    "commons-lang3",
+    "3.14.0"
+   ],
+   [
+    "jackson-core",
+    "2.18.2"
+   ],
+   [
+    "jackson-databind",
+    "2.18.2"
+   ],
+   [
+    "log4j-api",
+    "2.14.1"
+   ],
+   [
+    "log4j-core",
+    "2.14.1"
+   ]
+  ],
+  "fat": []
+ },
+ "OWASP": {
+  "original": [
+   [
+    "commons-lang3-3.14.0.jar",
+    [
+     "pkg:maven/org.apache.commons/commons-lang3@3.14.0"
+    ],
+    0
+   ],
+   [
+    "gson-2.11.0.jar",
+    [
+     "pkg:maven/com.google.code.gson/gson@2.11.0"
+    ],
+    0
+   ],
+   [
+    "jackson-annotations-2.18.2.jar",
+    [
+     "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.18.2"
+    ],
+    0
+   ],
+   [
+    "jackson-core-2.18.2.jar",
+    [
+     "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.18.2"
+    ],
+    0
+   ],
+   [
+    "jackson-databind-2.18.2.jar",
+    [
+     "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.18.2"
+    ],
+    0
+   ],
+   [
+    "log4j-api-2.14.1.jar",
+    [
+     "pkg:maven/org.apache.logging.log4j/log4j-api@2.14.1"
+    ],
+    0
+   ],
+   [
+    "log4j-core-2.14.1.jar",
+    [
+     "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1"
+    ],
+    0
+   ]
+  ],
+  "fat": [
+   [
+    "fatapp-1.0.jar",
+    [],
+    0
+   ]
+  ]
+ }
+}
