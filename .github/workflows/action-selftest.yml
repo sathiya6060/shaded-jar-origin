@@ -1,0 +1,34 @@
+name: action-selftest
+on:
+  push:
+    paths:
+      - action.yml
+      - action_scan.py
+      - shaded_jar.py
+      - .github/workflows/action-selftest.yml
+  pull_request:
+    paths:
+      - action.yml
+      - action_scan.py
+      - shaded_jar.py
+      - .github/workflows/action-selftest.yml
+permissions:
+  contents: read
+jobs:
+  selftest:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - id: scan
+        uses: ./
+        with:
+          jar: fixtures/shaded.jar
+          db: db.json
+      - name: Check the scan found the shaded libraries
+        shell: bash
+        env:
+          DETECTED: ${{ steps.scan.outputs.detected-count }}
+        run: |
+          echo "detected: $DETECTED"
+          test "$DETECTED" -ge 1
+          test -f shaded-jar-report.json
