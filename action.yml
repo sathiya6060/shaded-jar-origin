@@ -1,0 +1,47 @@
+name: 'Shaded Jar Origin Scan'
+description: 'Find Java libraries shaded into a fat jar, even after package renaming and metadata removal, by class fingerprint.'
+author: 'Sathiyaseelan S'
+branding:
+  icon: 'search'
+  color: 'orange'
+inputs:
+  jar:
+    description: 'Path to the jar file to scan'
+    required: true
+  db:
+    description: 'Fingerprint database json path or glob, one per line. Empty uses the databases bundled with this action.'
+    required: false
+    default: ''
+  fail-on-detect:
+    description: 'Fail the step when a known library is detected (true or false)'
+    required: false
+    default: 'false'
+  report:
+    description: 'Path for the json report'
+    required: false
+    default: 'shaded-jar-report.json'
+outputs:
+  detected-count:
+    description: 'Number of known libraries detected in the jar'
+    value: ${{ steps.scan.outputs.detected-count }}
+  report:
+    description: 'Path of the json report'
+    value: ${{ steps.scan.outputs.report }}
+runs:
+  using: 'composite'
+  steps:
+    - id: scan
+      shell: bash
+      env:
+        INPUT_JAR: ${{ inputs.jar }}
+        INPUT_DB: ${{ inputs.db }}
+        INPUT_FAIL: ${{ inputs.fail-on-detect }}
+        INPUT_REPORT: ${{ inputs.report }}
+        ACTION_PATH: ${{ github.action_path }}
+      run: |
+        args=(--jar "$INPUT_JAR" --report "$INPUT_REPORT")
+        while IFS= read -r line; do
+          [ -n "$line" ] && args+=(--db "$line")
+        done <<< "$INPUT_DB"
+        [ "$INPUT_FAIL" = "true" ] && args+=(--fail-on-detect)
+        python3 "$ACTION_PATH/action_scan.py" "${args[@]}"

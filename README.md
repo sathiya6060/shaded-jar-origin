@@ -79,6 +79,33 @@ python3 -m unittest discover -v
 python3 shaded_jar.py --help
 ```
 
+## GitHub Action
+
+Scan a built jar in your workflow. The step writes a table to the job
+summary, saves a json report, and can fail the build when a known
+library is found inside.
+
+```yaml
+- uses: sathiya6060/shaded-jar-origin@v1
+  with:
+    jar: target/app-1.0.jar
+    fail-on-detect: 'true'
+```
+
+Inputs: `jar` (required), `db` (fingerprint database path or glob, one
+per line; empty uses the seven databases bundled here), `fail-on-detect`
+(`true` or `false`, default `false`), and `report` (json report path,
+default `shaded-jar-report.json`). Outputs: `detected-count` and
+`report`. Python 3 on the runner is the only need; nothing is
+downloaded and the jar never leaves the runner.
+
+Build a database for another library from its original jar, commit the
+json, and pass it through `db`:
+
+```bash
+python3 shaded_jar.py index original.jar --out my-library.json
+```
+
 ## Limits, plainly
 
 - Obfuscated jars (ProGuard renaming methods and fields): **6 of 7**.
